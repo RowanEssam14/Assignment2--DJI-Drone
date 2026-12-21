@@ -1,0 +1,55 @@
+/* ----------------Utility Classes ----------------*/
+
+.mx-auto {
+  margin-inline: auto;
+}
+.d-flex {
+  display: flex;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.align-items-center {
+  align-items: center;
+}
+/* Margin */
+.mr-8 {
+  margin-right: 8px;
+}
+.mr-32 {
+  margin-right: 32px;
+}
+
+/* Padding */
+
+.px-24 {
+  padding-inline: 24px;
+}
+.py-16 {
+  padding-block: 16px;
+}
+.px-80 {
+  padding-inline: 80px;
+}
+
+/* background-color */
+.bg-violet50 {
+  background-color: var(--color-violet-50);
+}
+/* Border */
+.rounded-8 {
+  border-radius: 8px;
+}
+/* Text */
+.text-24 {
+  font-size: 24px;
+}
+.fw-bold {
+  font-weight: bold;
+}
+.fw-500 {
+  font-weight: 500;
+}
+.text-violet{
+    color:var(--color-violet-500)
+}
