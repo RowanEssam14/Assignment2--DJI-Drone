@@ -5,9 +5,9 @@
   --color-violet-400: #a684ff;
   --color-violet-500: #8e51ff;
   --color-violet-800: #6b4ea0;
-
-  --color-gray-800: #333333;
+  --color-gray-200: #e5e7eb;
   --color-gray-400: #99a1af;
+  --color-gray-800: #333333;
   --color-red-100: #ffe2e2;
   --color-red-600: #e7000b;
 
@@ -137,4 +137,50 @@ button {
 }
 .banner-action {
   padding: 16px 28px;
+}
+
+/* Testimonials Styles */
+.testimonials-body {
+  column-gap: 48px;
+}
+.testimonials-body .stats {
+  width: calc((100% - 48px) * 0.3);
+}
+.testimonials-body .customer-reviews {
+  width: calc((100% - 48px) * 0.7);
+}
+.stats {
+  height: fit-content;
+  position: sticky;
+  top: 32px;
+}
+.stats .stats-body .progress-bar,
+.stats .stats-body .progress {
+  height: 12px;
+  border-radius: 32px;
+}
+
+.stats .stats-body .progress-bar {
+  background-color: var(--color-gray-200);
+  width: 100%;
+}
+.stats .stats-body .progress {
+  background-color: #f0b100;
+}
+
+.stats .stats-footer span {
+  display: block;
+  text-align: center;
+}
+.customer-reviews .review-header img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+}
+.customer-reviews,
+.customer-reviews .review-header .info {
+  flex-direction: column;
+}
+.customer-reviews .review-body p {
+  line-height: 28px;
 }
