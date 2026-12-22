@@ -124,17 +124,17 @@ button {
 .specification-item .description {
   line-height: 24px;
 }
-.specification-item .footer {
+.specification-item .specification-footer {
   padding-top: 20px;
   border-top: 1px solid #eeedf5;
 }
-.specification-item .footer span {
+.specification-item .specification-footer span {
   display: block;
 }
-.specification-item .footer :first-child {
+.specification-item .specification-footer :first-child {
   color: var(--color-violet-800);
 }
-.specification-item .footer :last-child {
+.specification-item .specification-footer :last-child {
   color: #777777;
 }
 .banner-action {
