@@ -1,12 +1,6 @@
-/* ----------------Utility Classes ----------------*/
-
+/* ------------------------ Display ------------------------*/
 .d-flex {
   display: flex;
-}
-.flex-center {
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 .justify-between {
   justify-content: space-between;
@@ -14,14 +8,24 @@
 .align-items-center {
   align-items: center;
 }
-/* Position */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gap-x-12{
+  column-gap: 12px;
+}
+
+/* ------------------------ Position ------------------------*/
 .relative {
   position: relative;
 }
 .absolute {
   position: absolute;
 }
-/* Width */
+
+/* ------------------------ Width ------------------------*/
 .w-100 {
   width: 100%;
 }
@@ -31,10 +35,18 @@
 .w-85 {
   width: 85%;
 }
-/* Margin */
+
+/* ------------------------ Spacing ------------------------*/
+/*--------- Margin --------*/
 .mx-auto {
   margin-inline: auto;
 }
+
+/* Margin Top */
+.mt-48{
+  margin-top: 48px;
+}
+/* Margin Right */
 .mr-8 {
   margin-right: 8px;
 }
@@ -47,17 +59,43 @@
 .mr-32 {
   margin-right: 32px;
 }
+
+/* Margin Bottom */
+.mb-8 {
+  margin-bottom: 8px;
+}
+.mb-12 {
+  margin-bottom: 12px;
+}
 .mb-16 {
   margin-bottom: 16px;
+}
+.mb-24 {
+  margin-bottom: 24px;
+}
+.mb-28 {
+  margin-bottom: 28px;
 }
 .mb-32 {
   margin-bottom: 32px;
 }
+.mb-64 {
+  margin-bottom: 64px;
+}
 
-/* Padding */
+/*--------- Padding --------*/
+/* Padding all */
 .p-20 {
   padding: 20px;
 }
+.p-32 {
+  padding: 32px;
+}
+.p-40 {
+  padding: 40px;
+}
+
+/* Padding Inline */
 .px-12 {
   padding-inline: 12px;
 }
@@ -70,33 +108,29 @@
 .px-80 {
   padding-inline: 80px;
 }
+
+/* Padding Block */
 .py-4 {
   padding-block: 4px;
 }
 .py-16 {
   padding-block: 16px;
 }
-.pb-16{
+.py-80 {
+  padding-block: 80px;
+}
+
+/* Padding Bottom */
+.pb-16 {
   padding-bottom: 16px;
 }
 
-/* background-color */
-.bg-white {
-  background-color: #fff;
+/* Padding Right */
+.pr-24 {
+  padding-right: 24px;
 }
-.bg-violet50 {
-  background-color: var(--color-violet-50);
-}
-.bg-violet400 {
-  background-color: var(--color-violet-400);
-}
-.bg-violet500 {
-  background-color: var(--color-violet-500);
-}
-.bg-red-100 {
-  background-color: var(--color-red-100);
-}
-/* Border */
+
+/* ------------------------Border  ------------------------*/
 .rounded-8 {
   border-radius: 8px;
 }
@@ -112,7 +146,9 @@
 .border-gray-400 {
   border: 1px solid #99a1af;
 }
-/* Text */
+/* ------------------------Text  ------------------------*/
+
+/* ----Font Size---- */
 .text-14 {
   font-size: 14px;
 }
@@ -125,12 +161,14 @@
 .text-24 {
   font-size: 24px;
 }
+.text-30 {
+  font-size: 30px;
+}
 .text-32 {
   font-size: 32px;
 }
-.fw-bold {
-  font-weight: bold;
-}
+
+/* ----Font Weight---- */
 .fw-500 {
   font-weight: 500;
 }
@@ -140,15 +178,75 @@
 .fw-700 {
   font-weight: 700;
 }
+.fw-800 {
+  font-weight: 800;
+}
+
+/* ----Font Color---- */
+.text-white {
+  color: #fff;
+}
+.text-violet-100 {
+  color: var(--color-violet-100);
+}
+.text-violet-200 {
+  color: var(--color-violet-200);
+}
 .text-violet {
   color: var(--color-violet-500);
 }
-.text-white {
-  color: #fff;
+.text-turquoise {
+  color: #0092b8;
+}
+.text-green {
+  color: #009966;
+}
+.text-orange {
+  color: #f54900;
+}
+.text-blue {
+  color: #0084d1;
 }
 .text-red-600 {
   color: var(--color-red-600);
 }
+
+/* ----Font Properties---- */
 .line-through {
   text-decoration: line-through;
+}
+.uppercase {
+  text-transform: uppercase;
+}
+.text-center {
+  text-align: center;
+}
+
+/* ------------------------ Background Color ------------------------*/
+.bg-white {
+  background-color: #fff;
+}
+.bg-violet50 {
+  background-color: var(--color-violet-50);
+}
+.bg-violet400 {
+  background-color: var(--color-violet-400);
+}
+.bg-violet500 {
+  background-color: var(--color-violet-500);
+}
+.bg-red-100 {
+  background-color: var(--color-red-100);
+}
+.bg-turquoise-50 {
+  background-color: #cefafe;
+}
+.bg-green-50 {
+  background-color: #d0fae5;;
+}
+.bg-orange-50 {
+  background-color: #ffedd4;;;
+}
+.bg-blue-50 {
+  background-color: #dff2fe;;;;
 }

@@ -12,6 +12,7 @@
     />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/utilites.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   </head>
   <body>
     <header>
@@ -19,20 +20,21 @@
         <div class="d-flex justify-between align-items-center px-24 py-16">
           <div class="nav-logo d-flex align-items-center">
             <img src="/assets/icons/helicopter-solid-full.png" class="mr-8 rounded-8" alt="DJI Logo" />
-            <span class="text-24 fw-bold">DJI Mavic 4 Pro</span>
+            <span class="text-24 fw-700">DJI Mavic 4 Pro</span>
           </div>
           <div class="nav-links">
             <ul class="d-flex">
-              <li class="nav-link mr-32 fw-500"><a href="hero" class="active">Home</a></li>
-              <li class="nav-link mr-32 fw-500"><a href="specifications">Specifications</a></li>
-              <li class="nav-link mr-32 fw-500"><a href="testimonials">Rating & Reviews</a></li>
-              <li class="nav-link fw-500"><a href="related-products">Related Products</a></li>
+              <li class="nav-link mr-32 fw-500"><a href="#hero" class="active">Home</a></li>
+              <li class="nav-link mr-32 fw-500"><a href="#specifications">Specifications</a></li>
+              <li class="nav-link mr-32 fw-500"><a href="#testimonials">Rating & Reviews</a></li>
+              <li class="nav-link fw-500"><a href="#related-products">Related Products</a></li>
             </ul>
           </div>
         </div>
       </nav>
     </header>
-    <section class="hero" id="hero">
+
+    <section class="hero px-80" id="hero">
       <div class="hero-inner d-flex px-24">
         <div class="hero-image p-20 rounded-24 border-gray-400 w-50 relative">
           <span class="absolute px-12 py-4 text-white fw-600 text-14 rounded-16 bg-violet500">-12% OFF</span>
@@ -61,14 +63,145 @@
             <p>Or pay in 4 interest-free payments of $624.75</p>
           </div>
           <div class="hero-actions d-flex">
-            <button class=" bg-violet500 text-white fw-700 text-18 rounded-32 px-32 py-16 flex-center">
+            <button class="bg-violet500 text-white fw-700 text-18 rounded-32 px-32 py-16 flex-center">
               <img src="assets/icons/cart-shopping-solid-full.png" alt="cart icon" class="mr-12" />
               <span>Add to Cart -$2,499</span>
             </button>
-            <button class=" bg-white fw-700 text-18 rounded-32 px-32 py-16 border-gray-400 flex-center">
+            <button class="bg-white fw-700 text-18 rounded-32 px-32 py-16 border-gray-400 flex-center">
               <img src="assets/icons/heart-solid-full.png" alt="cart icon" class="mr-12" />
               <span>Add to Wishlist</span>
             </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="specifications px-80 py-80 bg-violet50" id="specifications">
+      <div class="specifications-inner px-24">
+        <div class="specifications-header text-center mb-64">
+          <h2 class="mb-16">
+            Explore the
+            <span class="text-violet">Key Features</span>
+          </h2>
+          <p class="text-20">Powerful technology designed to make every flight extraordinary</p>
+        </div>
+        <div class="specifications-items d-flex justify-between">
+          <div class="specification-item">
+            <div class="bg-white p-32 rounded-24 inner">
+              <img src="assets/icons/video-solid-full.png" alt="video icon" class="rounded-16 mb-24 bg-violet50" />
+              <p class="fw-600 text-14 text-violet uppercase mb-8">01 / Camera</p>
+              <h3 class="mb-12">8K Cinema Video</h3>
+              <p class="description mb-28">
+                Capture crisp, detailed footage and professional-quality aerial shots with an advanced high-resolution
+                camera.
+              </p>
+              <div class="footer">
+                <span class="text-24 fw-800">8K</span>
+                <span>Video resolution</span>
+              </div>
+            </div>
+          </div>
+          <div class="specification-item">
+            <div class="bg-white p-32 rounded-24 inner">
+              <img
+                src="assets/icons/camera-solid-full.png"
+                alt="camera icon"
+                class="rounded-16 mb-24 bg-turquoise-50"
+              />
+              <p class="fw-600 text-14 text-violet uppercase mb-8">02 / Photography</p>
+              <h3 class="mb-12">48MP Photos</h3>
+              <p class="description mb-28">
+                Preserve the fine details in landscapes, architecture, and creative projects with high-resolution
+                photography.
+              </p>
+              <div class="footer">
+                <span class="text-24 fw-800">48MP</span>
+                <span>Photo resolution</span>
+              </div>
+            </div>
+          </div>
+          <div class="specification-item">
+            <div class="bg-white p-32 rounded-24 inner">
+              <img
+                src="assets/icons/battery-full-solid-full.png"
+                alt="battery icon"
+                class="rounded-16 mb-24 bg-green-50"
+              />
+              <p class="fw-600 text-14 text-green uppercase mb-8">03 / Endurance</p>
+              <h3 class="mb-12">Longer Flights</h3>
+              <p class="description mb-28">
+                Spend more time framing the perfect shot with a flight time built for extended creative sessions.
+              </p>
+              <div class="footer">
+                <span class="text-24 fw-800">40 min</span>
+                <span>Flight time</span>
+              </div>
+            </div>
+          </div>
+          <div class="specification-item">
+            <div class="bg-white p-32 rounded-24 inner">
+              <img
+                src="assets/icons/satellite-dish-solid-full.png"
+                alt="satellite icon"
+                class="rounded-16 mb-24 bg-orange-50"
+              />
+              <p class="fw-600 text-14 text-orange uppercase mb-8">04 / Connectivity</p>
+              <h3 class="mb-12">Extended Range</h3>
+              <p class="description mb-28">
+                Explore more of your surroundings while keeping your aerial workflow connected and controlled.
+              </p>
+              <div class="footer">
+                <span class="text-24 fw-800">10 km</span>
+                <span>Maximum range</span>
+              </div>
+            </div>
+          </div>
+          <div class="specification-item">
+            <div class="bg-white p-32 rounded-24 inner">
+              <img
+                src="assets/icons/shield-halved-solid-full.png"
+                alt="shield icon"
+                class="rounded-16 mb-24 bg-blue-50"
+              />
+              <p class="fw-600 text-14 text-blue uppercase mb-8">05 / Safety</p>
+              <h3 class="mb-12">360° Obstacle Avoidance</h3>
+              <p class="description mb-28">
+                Smart obstacle sensing helps you fly with more confidence in complex environments.
+              </p>
+              <div class="footer">
+                <span class="text-24 fw-800">360° AI</span>
+                <span>Obstacle sensing</span>
+              </div>
+            </div>
+          </div>
+          <div class="specification-item">
+            <div class="bg-white p-32 rounded-24 inner">
+              <img src="assets/icons/gauge-high-solid-full.png" alt="gauge icon" class="rounded-16 mb-24 bg-red-100" />
+              <p class="fw-600 text-14 text-red-600 uppercase mb-8">01 / Camera</p>
+              <h3 class="mb-12">Built for Speed</h3>
+              <p class="description mb-28">
+                Responsive flight performance helps you follow the action and capture dynamic scenes.
+              </p>
+              <div class="footer">
+                <span class="text-24 fw-800">68 km/h</span>
+                <span>Maximum speed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="banner bg-violet500 p-40 mt-48 rounded-24">
+          <span class="uppercase text-violet-200 fw-600 mb-8">made for creators</span>
+          <div class="d-flex justify-between">
+            <div class="banner-text">
+              <p class="text-30 fw-700 mb-8 text-white">Your next perspective starts here.</p>
+              <p class="text-violet-100">
+                Professional imaging, intelligent flight, and reliable performance in one drone.
+              </p>
+            </div>
+            <div class="banner-action bg-white rounded-24 d-flex align-items-center gap-x-12">
+              <a href="#related-product" class="text-violet fw-700">Explore Accessories</a>
+              <i class="fa-regular fa-circle-question text-violet text-16"></i>
+            </div>
           </div>
         </div>
       </div>

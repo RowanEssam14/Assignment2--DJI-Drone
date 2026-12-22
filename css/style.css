@@ -1,7 +1,11 @@
 :root {
   --color-violet-50: #f5f3ff;
+  --color-violet-100: #ede9fe;
+  --color-violet-200: #ddd6ff;
   --color-violet-400: #a684ff;
   --color-violet-500: #8e51ff;
+  --color-violet-800: #6b4ea0;
+
   --color-gray-800: #333333;
   --color-gray-400: #99a1af;
   --color-red-100: #ffe2e2;
@@ -20,11 +24,19 @@
 body {
   font-family: "Exo", sans-serif;
   color: var(--color-gray-800);
+  /* line-height: 26px; */
 }
 
 /* General Styles */
 h1 {
   font-size: 48px;
+}
+h2 {
+  font-size: 36px;
+}
+h3 {
+  font-size: 24px;
+  font-weight: 700;
 }
 button {
   border: none;
@@ -68,7 +80,7 @@ button {
 
 /* Hero Styles */
 .hero {
-  padding: 176px 96px;
+  padding-block: 176px;
 }
 .hero .hero-inner {
   gap: 64px;
@@ -87,4 +99,42 @@ button {
 .hero .hero-actions {
   gap: 16px;
   flex-direction: column;
+}
+
+/* Specifications Styles */
+.specifications img {
+  width: 56px;
+  height: 56px;
+  padding: 12px;
+}
+.specifications-items {
+  flex-wrap: wrap;
+  row-gap: 24px;
+  justify-content: space-between;
+}
+.specification-item {
+  /* we have padding 24 px twice next the middle div only, so i subtracted that from the width to be able to distribute the space between the elements using justify-between, to prevent adding padding-inline to each div */
+  width: calc((100% - 48px) / 3);
+}
+.specification-item .inner {
+  height: 100%;
+}
+.specification-item .description {
+  line-height: 24px;
+}
+.specification-item .footer {
+  padding-top: 20px;
+  border-top: 1px solid #eeedf5;
+}
+.specification-item .footer span {
+  display: block;
+}
+.specification-item .footer :first-child {
+  color: var(--color-violet-800);
+}
+.specification-item .footer :last-child {
+  color: #777777;
+}
+.banner-action {
+  padding: 16px 28px;
 }
