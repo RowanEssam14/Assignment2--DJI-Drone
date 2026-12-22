@@ -103,6 +103,9 @@
 .p-20 {
   padding: 20px;
 }
+.p-24 {
+  padding: 24px;
+}
 .p-32 {
   padding: 32px;
 }
@@ -113,6 +116,9 @@
 /* Padding Inline */
 .px-12 {
   padding-inline: 12px;
+}
+.px-16 {
+  padding-inline: 16px;
 }
 .px-24 {
   padding-inline: 24px;
@@ -127,6 +133,9 @@
 /* Padding Block */
 .py-4 {
   padding-block: 4px;
+}
+.py-8 {
+  padding-block: 8px;
 }
 .py-12 {
   padding-block: 12px;
@@ -159,6 +168,9 @@
 .rounded-8 {
   border-radius: 8px;
 }
+.rounded-12 {
+  border-radius: 12px;
+}
 .rounded-16 {
   border-radius: 16px;
 }
@@ -179,6 +191,9 @@
 /* ----Font Size---- */
 .text-14 {
   font-size: 14px;
+}
+.text-16 {
+  font-size: 16px;
 }
 .text-18 {
   font-size: 18px;
@@ -278,12 +293,24 @@
 .bg-turquoise-50 {
   background-color: #cefafe;
 }
+.bg-turquoise-500 {
+  background-color: #00b8db;;
+}
 .bg-green-50 {
   background-color: #d0fae5;
+}
+.bg-green-500 {
+  background-color: #00c950;;
 }
 .bg-orange-50 {
   background-color: #ffedd4;
 }
+.bg-orange-500 {
+  background-color: #ff6900;;
+}
 .bg-blue-50 {
   background-color: #dff2fe;
+}
+.bg-blue-500{
+  background-color: #00bba7;;
 }

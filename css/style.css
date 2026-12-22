@@ -24,6 +24,7 @@
 body {
   font-family: "Exo", sans-serif;
   color: var(--color-gray-800);
+  font-size: 16px;
   /* line-height: 26px; */
 }
 
@@ -183,4 +184,33 @@ button {
 }
 .customer-reviews .review-body p {
   line-height: 28px;
+}
+
+/* Products Styles */
+.products-inner {
+  flex-direction: column;
+}
+.products .products-body {
+  flex-wrap: wrap;
+}
+.products .products-body .product {
+  width: calc((100% - 96px) / 4);
+}
+.products .product img {
+  height: 192px;
+  object-fit: cover;
+}
+.products .product .img span {
+  top: 12px;
+  left: 12px;
+}
+.products button {
+  color: var(--color-violet-500);
+  border: 2px solid var(--color-violet-500);
+  background-color: transparent;
+  width: fit-content;
+}
+.products button:hover {
+  color: white;
+  background-color: var(--color-violet-500);
 }
