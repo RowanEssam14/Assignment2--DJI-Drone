@@ -161,7 +161,6 @@ button {
   height: 12px;
   border-radius: 32px;
 }
-
 .stats .stats-body .progress-bar {
   background-color: var(--color-gray-200);
   width: 100%;
@@ -169,7 +168,6 @@ button {
 .stats .stats-body .progress {
   background-color: #f0b100;
 }
-
 .stats .stats-footer span {
   display: block;
   text-align: center;
@@ -224,13 +222,25 @@ button {
 .footer .info {
   width: calc((100% - 96px) / 4);
 }
-
 .footer .social {
   width: 40px;
   height: 40px;
   cursor: pointer;
   background-color: #1e2939;
   border-radius: 6px;
+  transition: color 0.3 ease;
+}
+.footer .social.facebook:hover {
+  background-color: #1877f2;
+}
+.footer .social.twitter:hover {
+  background-color: #1da1f2;
+}
+.footer .social.instagram:hover {
+  background-color: #e4405f;
+}
+.footer .social.youtube:hover {
+  background-color: #ff0000;
 }
 .footer .info a {
   color: var(--color-gray-400);
