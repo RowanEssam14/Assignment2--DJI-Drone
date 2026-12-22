@@ -28,6 +28,9 @@
 .gap-16 {
   gap: 16px;
 }
+.gap-32 {
+  gap: 16px;
+}
 
 /* ------------------------ Position ------------------------*/
 .relative {
@@ -68,6 +71,9 @@
 .mr-16 {
   margin-right: 16px;
 }
+.mr-24 {
+  margin-right: 24px;
+}
 .mr-32 {
   margin-right: 32px;
 }
@@ -100,6 +106,12 @@
 
 /*--------- Padding --------*/
 /* Padding all */
+.p-8 {
+  padding: 8px;
+}
+.p-12 {
+  padding: 12px;
+}
 .p-20 {
   padding: 20px;
 }
@@ -143,6 +155,7 @@
 .py-16 {
   padding-block: 16px;
 }
+
 .py-80 {
   padding-block: 80px;
 }
@@ -165,6 +178,9 @@
 }
 
 /* ------------------------Border  ------------------------*/
+.rounded-6 {
+  border-radius: 6px;
+}
 .rounded-8 {
   border-radius: 8px;
 }

@@ -8,6 +8,7 @@
   --color-gray-200: #e5e7eb;
   --color-gray-400: #99a1af;
   --color-gray-800: #333333;
+  --color-gray-900: #101828;
   --color-red-100: #ffe2e2;
   --color-red-600: #e7000b;
 
@@ -213,4 +214,35 @@ button {
 .products button:hover {
   color: white;
   background-color: var(--color-violet-500);
+}
+
+/* Footer styles */
+.footer {
+  padding: 64px 80px 32px;
+  background-color: var(--color-gray-900);
+}
+.footer .info {
+  width: calc((100% - 96px) / 4);
+}
+
+.footer .social {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  background-color: #1e2939;
+  border-radius: 6px;
+}
+.footer .info a {
+  color: var(--color-gray-400);
+  cursor: pointer;
+  transition: color 0.3 ease;
+}
+.footer .info a:hover {
+  color: #ffffff;
+}
+.footer .copy-right {
+  border-top: 1px solid #1e2939;
+}
+.footer .copy-right img {
+  height: 20px;
 }
